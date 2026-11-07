@@ -53,7 +53,6 @@ bool Insere(NodePtr &node, int x)
         node->Dir = nullptr;
         node->Esq = nullptr;
         verify = true;
-        
     }
     else if (node->Info == x)
     {
@@ -67,7 +66,7 @@ bool Insere(NodePtr &node, int x)
         }
         else if (node->Info < x)
         {
-           verify = Insere(node->Dir, x);
+            verify = Insere(node->Dir, x);
         }
         else
         {
@@ -77,4 +76,26 @@ bool Insere(NodePtr &node, int x)
     return verify;
 }
 
+bool Remove(NodePtr &node, int x)
+{
+    bool verify = false;
+    if (Vazia(node) == true)
+    {
+        return verify;
+    }else{
+        if(node->Info > x){
+            verify = Remove(node->Esq, x);
+        }else if(node->Info < x){
+            verify = Remove(node->Dir, x);
+        }else{
+            NodePtr Aux = node;
+            verify = true;
+            if (node->Esq == nullptr && node->Dir == nullptr){
+                
+            }
+        }
 
+    }
+
+
+}
