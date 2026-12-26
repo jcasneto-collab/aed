@@ -69,7 +69,8 @@ Testing/
 
 # Ignorar arquivos compilados locais e pastas que não devem subir
 filaMain
-pilha
+/pilha/pilha
+/fila/fila
 /SLENDER-KOWA/
 /Trabalhos/
 /prova.md
